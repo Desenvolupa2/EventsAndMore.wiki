@@ -5,7 +5,7 @@
 | Action  | Brief Description  | Completed  
 |---|---|---|
 | User and staff management  | Allow users to register into the platform and have separate groups with its own permissions depending on the type of user (several kinds of staff, entities and organizers) and managing their legal information  |   [Yes] |
-| Overall Action 2 Title |  Task Description |  [Yes/No] |
+| Event booking and stand reservation systems | Allow organizers to set up events in a particular date in the venue and automatically enabling other entities to make a reservation for a stand in that particular event |  [No] |
 | Overall Action 3 Title |  Task Description |  [Yes/No] |
 
 ## Burn-down Graph
