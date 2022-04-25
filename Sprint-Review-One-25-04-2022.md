@@ -12,7 +12,7 @@
 
 *Here we need an image reflecting the advances in the Burn-down graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
-[IMAGE GOES HERE]
+https://app.zenhub.com/workspaces/desenvolupa2-62670cbad26b6f0015c81d0e/reports/burndown?entity=sprints&milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC8zNDUyOTM&invite=true
 
 [DESCRIPTION GOES HERE]
 
