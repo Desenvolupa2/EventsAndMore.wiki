@@ -30,6 +30,6 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Client Improvement  | Description |  
 |---|---|
-| Client Improvement Action 1 | Task Description  |  
+| Event manager from EventsAndMore suggested that the ideal scenario is for the users (entities) to have a map simulating the venue. | An implementation of a map simulating the venue showing all the stands in a visally simplistic way allowing the user to see available stands and non-available ones needs to be done. |  
 | Client Improvement Action 2  |  Task Description |
 | Client Improvement Action 3  |  Task Description | 
