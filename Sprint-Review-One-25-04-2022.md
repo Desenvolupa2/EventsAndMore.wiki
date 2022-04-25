@@ -4,7 +4,7 @@
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
-| Overall Action 1 Title  | Task Description  |   [Yes/No] |
+| User and staff management  | Allow users to register into the platform and have separate groups with its own permissions depending on the type of user (several kinds of staff, entities and organizers) and managing their legal information  |   [Yes] |
 | Overall Action 2 Title |  Task Description |  [Yes/No] |
 | Overall Action 3 Title |  Task Description |  [Yes/No] |
 
