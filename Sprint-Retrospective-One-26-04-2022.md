@@ -2,30 +2,37 @@
 
 | Assistant  | Role  |
 |---|---|
-| XXXXX  | Developer  |
-| XXXXX |  Front-End Expert |
-| XXXXX |  Scrum Master |
+| Alex Florensa  | Developer  |
+| Oriol LLobera  | Developer  |
+| Sebastian Bampton |  Developer |
+| Jaume Guasch |  Scrum Master |
+| Martí Serratosa |  Product Owner |
 
 ## Retrospective Overview
 
 | Team Member  | Issue Found  |
 |---|---|
-| XXXXX  | Description of the identified issue in the team/management/development  |
-| XXXXX |  Description of the identified issue in the team/management/development |
-| XXXXX |  Description of the identified issue in the team/management/development |
+| Martí  | Lack of communication and slow exchange of information.  |
+| Oriol |  User stories have to be better specified and clearer |
+| Alex |  It takes to much time to approve a pull request |
+| Jaume |  We have to code more together |
+| Sebas |  Talk more in order to don't do both the same task |
+
 
 ## Restrospective Actions
 
 | Action  | Description |
 |---|---|
-| Action 1  | Description of the action to overcome the identified issues  |
-| Action 2 |  Description of the action to overcome the identified issues  |
-| Action 3 |  Description of the action to overcome the identified issues  |
+| Update assignments  | Keep the GitHub updated with the project workflows and assignments  |
+| Inform |  Send messages to inform the team about updated  |
+| Meet more |  Inform when you are coding to meet and code together  |
 
 ## Next Sprint Team Organization
 
 | Assistant  | Role  |
 |---|---|
-| XXXXX  | Developer  |
-| XXXXX |  Front-End Expert |
-| XXXXX |  Scrum Master |  
+| Alex Florensa  | Front-End Expert  |
+| Oriol LLobera  | Developer  |
+| Sebastian Bampton |  Developer |
+| Jaume Guasch |  Scrum Master |
+| Martí Serratosa |  Product Owner |
