@@ -12,11 +12,12 @@
 
 The tasks planed to do in the Sprint Three are:
 
-- Managing event invoices
-- Designing and generating contracts 
-- reservation add services for stand
-- user update personal details
-- List all Events on 
+- Managing event invoices, including allowing the manager to upload them for the entities to see them
+- Designing and generating contracts for the entities that take part on an event for providing legal protection 
+- Finishing the functionalityfor reservations to be made for stands on a particular event, purchasing or hiring services from the catalog during an event for a particular stand
+- Add functionality for modifying user personal details and deleting profile
+- List all Events on the main page and allow visitors to buy tickets for the events
+- Restrict stand reservations visualization to only the entities logged in.
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are:
 
