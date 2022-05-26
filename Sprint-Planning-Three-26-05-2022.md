@@ -18,6 +18,7 @@ The tasks planed to do in the Sprint Three are:
 - Add functionality for modifying user personal details and deleting profile
 - List all Events on the main page and allow visitors to buy tickets for the events
 - Restrict stand reservations visualization to only the entities logged in.
+- Add a description in the event form.
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are:
 
