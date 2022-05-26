@@ -1,4 +1,4 @@
-# Sprint Retrospective Two (24-05-2022)
+# Sprint Retrospective Two (26-05-2022)
 
 | Assistant  | Role  |
 |---|---|
@@ -12,20 +12,21 @@
 
 | Team Member  | Issue Found  |
 |---|---|
-| Martí  | Can improve the use of merge and git technologies  |
-| Oriol |  text |
-| Alex |  text |
-| Jaume |  text |
-| Sebas |  text |
+| Martí  | Can improve the use of merge and git technologies |
+| Oriol |  Increase the HTML templates and front-end development |
+| Alex |  All good! |
+| Jaume |  Improve time predictions needed for the tasks |
+| Sebas |  Lack of back-end knowledges, needs work |
 
 
 ## Restrospective Actions
 
 | Action  | Description |
 |---|---|
-| Update assignments  | Keep the GitHub updated with the project workflows and assignments  |
+| Work together |  Help each-other to know all the GitHub and git tips  |
+| Check Bootstrap  | Improve the front-end development with Bootstrap  |
 | Inform |  Send messages to inform the team about updated  |
-| Meet more |  Inform when you are coding to meet and code together  |
+| Plan |  Do small steps in order to improve time planning  |
 
 ## Next Sprint Team Organization
 
