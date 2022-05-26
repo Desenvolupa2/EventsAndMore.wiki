@@ -24,7 +24,7 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 | Team Member  | Overall Task Description  |  
 |---|---|
 | Alex  | Adding functionalities to make reservations for stands and purchasing addiitonal services for each stand that has a reservation with the entity  |   
-| Martí | Listing all events on the main page for advertising purposes with details related to the event and redirecting to the event page  |  
+| Martí | Listing all events on the main page for advertising purposes with details related to the event and redirecting to the event page, using a carousel to provice better looking front-end. Making the event page, including functionality to redirect to the reservations' page, etc.  |  
 | Jaume | List all invoices on the managers' profile and making it possible for the manager to upload a pdf with the invoice details so that it can be visualized by the entities  |  
 | Sebas | No tasks assigned  |  
 | Oriol | Creating forms to update and delete user profiles  |
