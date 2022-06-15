@@ -1,4 +1,4 @@
-# Daily Meeting: 24-03-2022
+# Daily Meeting: 2022-03-24
 
 | Assistant  | Role  |
 |---|---|
