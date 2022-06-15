@@ -1,6 +1,8 @@
 # Home of the EventsAndMore wiki
 
-# Daily meetings:
+We have work following the SCRUM technique though multiple sprints.
+
+## Daily meetings:
 - [2022 03 24](https://github.com/Desenvolupa2/EventsAndMore/wiki/Daily-Meeting-2022-03-24)
 - [2022 05 03](https://github.com/Desenvolupa2/EventsAndMore/wiki/Daily-Meeting-2022-05-03)
 - [2022 05 10](https://github.com/Desenvolupa2/EventsAndMore/wiki/Daily-Meeting-2022-05-10)
