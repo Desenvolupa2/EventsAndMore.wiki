@@ -1,4 +1,4 @@
-# Sprint Review Two (24-05-2022)
+# Sprint Review (2022-05-24) Two
 
 ## Work Scheduled/Performed
 
