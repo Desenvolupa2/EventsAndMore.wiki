@@ -1,4 +1,4 @@
-# Sprint Planning Two (28-04-2022)
+# Sprint Planning (2022-04-28) Two
 
 | Assistant  | Role  |
 |---|---|
