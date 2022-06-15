@@ -1,4 +1,4 @@
-# Sprint Retrospective Three (15-06-2022)
+# Sprint Retrospective (2022-06-15) Three
 
 | Assistant  | Role  |
 |---|---|
