@@ -1,4 +1,4 @@
-# Sprint Planning Three (26-05-2022)
+# Sprint Planning (2022-05-26) Three
 
 | Assistant  | Role  |
 |---|---|
