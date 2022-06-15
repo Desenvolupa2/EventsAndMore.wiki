@@ -4,10 +4,10 @@
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
-| Define the UML diagram  | Do the UML diagram and set up all the models of the application  |   [Yes] |
-| User and staff management  | Allow users to register into the platform and have separate groups with its own permissions depending on the type of user (several kinds of staff, entities and organizers) and managing their legal information  |   [Yes] |
-| Event booking and stand reservation systems | Allow organizers to set up events in a particular date in the venue and automatically enabling other entities to make a reservation for a stand in that particular event |  [No] |
-| Begin the addition services |  Set up the basics of the services management |  [Yes] |
+| Define the UML diagram  | Do the UML diagram and set up all the models of the application  | ✅ |
+| User and staff management  | Allow users to register into the platform and have separate groups with its own permissions depending on the type of user (several kinds of staff, entities and organizers) and managing their legal information  | ✅|
+| Event booking and stand reservation systems | Allow organizers to set up events in a particular date in the venue and automatically enabling other entities to make a reservation for a stand in that particular event | ❌ |
+| Begin the addition services |  Set up the basics of the services management | ✅ |
 
 ## Burn-down Graph
 
