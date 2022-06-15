@@ -1,4 +1,4 @@
-# Sprint Retrospective One (26-04-2022)
+# Sprint Retrospective (2022-04-26) One
 
 | Assistant  | Role  |
 |---|---|
