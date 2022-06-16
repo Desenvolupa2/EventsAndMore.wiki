@@ -22,7 +22,7 @@ You can check the GitHub Kanban workflow here: https://github.com/orgs/Desenvolu
 
 ## Brun-up (Velocity) Graph
 
-We haven't used the Brun-up Graph because we work better with the Kanban workflow of GitHub. After the first Sprint we saw there wasn't any need for the project workflow between the team members.
+We haven't used the Burn-up Graph because we work better with the Kanban workflow of GitHub. After the first Sprint we saw there wasn't any need for the project workflow between the team members.
 
 You can check the GitHub Kanban workflow here: https://github.com/orgs/Desenvolupa2/projects/1/views/2
 
@@ -30,6 +30,4 @@ You can check the GitHub Kanban workflow here: https://github.com/orgs/Desenvolu
 
 The presentation of the project results after three sprints will be done the 16th of June 2022. Contact us if you want to join to the presentation at the University of Lleida.
 
-| Client Improvement  | Description |  
-|---|---|
-| - | - |
+Feedback and client improvements will be given at the presentation.
