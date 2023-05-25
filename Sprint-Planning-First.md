@@ -1,7 +1,7 @@
 # First Sprint Planning
 
 | Member  | Role  | 2nd Role |
-|---|---|
+|---|---|---|
 | Logan |  Scrum Master | Developer  |
 | Martí |  Product Owner | Developer  |
 
